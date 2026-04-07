@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge Institute - Desenvolvendo Líderes com Propósito</title>
+  <meta name="description" content="Programas, mentorias e experiências para líderes e profissionais que querem evoluir com consciência, clareza e impacto.">
+
+  <!-- Tailwind CSS -->
+  <link href="https://cdn.tailwindcss.com" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header">
+    <div class="nav-container">
+      <!-- Logo -->
+      <div class="nav-logo">
+        <a href="index.html" class="font-serif text-2xl font-bold text-caramel">Ki</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="nav-menu">
+        <li><a href="index.html">Início</a></li>
+
+        <li class="nav-dropdown">
+          <a href="sobre.html">Sobre</a>
+          <div class="nav-dropdown-menu">
+            <a href="sobre.html">Quem somos</a>
+            <a href="sobre.html#missao">Missão e abordagem</a>
+          </div>
+        </li>
+
+        <li class="nav-dropdown">
+          <a href="#programas">Programas</a>
+          <div class="nav-dropdown-menu">
+            <a href="insider-up.html">Insider UP</a>
+            <a href="mentoria-ia.html">Mentoria com IA</a>
+            <a href="academy.html">Academy</a>
+            <a href="coaching.html">Coaching Individual</a>
+            <a href="comunica.html">Comunica para se Destacar</a>
+            <a href="imersoes.html">Imersões Presenciais</a>
+          </div>
+        </li>
+
+        <li><a href="mente-de-ceo.html">Mente de CEO</a></li>
+        <li><a href="metodologia.html">Metodologia</a></li>
+        <li><a href="#">Conteúdos</a></li>
+        <li><a href="#">Eventos</a></li>
+        <li><a href="contactos.html">Contactos</a></li>
+
+        <li>
+          <a href="contactos.html" class="btn btn-primary nav-cta">Agendar Conversa</a>
+        </li>
+      </nav>
+
+      <!-- Mobile Hamburger -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- SECTION 1: HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="hero-content max-w-3xl mx-auto text-center">
+          <h1 class="font-serif text-black mb-6 fade-up">
+            Desenvolvemos líderes com propósito e resultados
+          </h1>
+
+          <p class="section-subtitle text-black mb-8 fade-up fade-up-delay-1">
+            Programas, mentorias e experiências para líderes e profissionais que querem evoluir com consciência, clareza e impacto.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 justify-center fade-up fade-up-delay-2">
+            <a href="#programas" class="btn btn-primary">Conhecer os Programas</a>
+            <a href="#" class="btn btn-secondary">Agendar Conversa</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: QUEM SOMOS -->
+    <section class="section bg-cream" id="quem-somos">
+      <div class="container mx-auto px-6 max-w-2xl text-center">
+        <span class="section-label fade-up">SOBRE NÓS</span>
+
+        <h2 class="section-title font-serif text-black fade-up fade-up-delay-1">
+          Transformação que começa por dentro
+        </h2>
+
+        <div class="divider mx-auto fade-up fade-up-delay-2"></div>
+
+        <p class="text-black mb-6 leading-relaxed fade-up fade-up-delay-3">
+          A Knowledge Institute é um espaço de aprendizagem e transformação para líderes conscientes. Acreditamos que o desenvolvimento genuíno de um líder passa pela integração do conhecimento com a inteligência emocional, a reflexão crítica e a ação orientada para resultados.
+        </p>
+
+        <p class="text-black leading-relaxed fade-up fade-up-delay-4">
+          Fundada por Patrícia Moreira, uma especialista em Psicologia do Trabalho com +15 anos de experiência, a Knowledge Institute oferece programas, mentorias e experiências imersivas que combinam metodologia própria, acompanhamento humano e impacto prático. Não formamos apenas profissionais. Formamos líderes conscientes.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: OS 3 PILARES -->
+    <section class="section section-alt" id="pilares">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <span class="section-label fade-up">O QUE NOS DISTINGUE</span>
+          <h2 class="section-title font-serif text-black fade-up fade-up-delay-1">Os Nossos 3 Pilares</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+          <!-- Pilar 1 -->
+          <div class="pillar-card fade-up fade-up-delay-1">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 2v20M2 12h20M6.22 6.22a9 9 0 0 1 11.56 0M6.22 17.78a9 9 0 0 0 11.56 0"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-black mb-3">Metodologia Própria e Ética</h3>
+            <p class="text-black text-sm leading-relaxed">
+              Desenvolvida ao longo de +15 anos, a nossa abordagem integra psicologia do trabalho, inteligência emocional e gestão contemporânea, sempre com rigor científico e princípios éticos.
+            </p>
+          </div>
+
+          <!-- Pilar 2 -->
+          <div class="pillar-card fade-up fade-up-delay-2">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-black mb-3">Acompanhamento Próximo e Humano</h3>
+            <p class="text-black text-sm leading-relaxed">
+              Aqui não somos números. Cada líder tem um programa personalizado, com mentores dedicados que realmente conhecem a tua jornada e desafios específicos.
+            </p>
+          </div>
+
+          <!-- Pilar 3 -->
+          <div class="pillar-card fade-up fade-up-delay-3">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="12 2 12 12 2 22 12 12 22 22"></polyline>
+              </svg>
+            </div>
+            <h3 class="font-serif text-black mb-3">Resultados Práticos e Transformadores</h3>
+            <p class="text-black text-sm leading-relaxed">
+              O nosso foco é em aplicação prática e impacto mensurável. Queremos que saias de cada programa com clareza, ferramentas e confiança para liderar diferente.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: PROGRAMAS E EXPERIÊNCIAS -->
+    <section class="section bg-cream" id="programas">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <span class="section-label fade-up">PROGRAMAS</span>
+          <h2 class="section-title font-serif text-black fade-up fade-up-delay-1">Programas e Experiências</h2>
+          <p class="section-subtitle fade-up fade-up-delay-2">
+            Caminhos desenhados para a tua evolução como líder e profissional.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <!-- Featured: Insider UP -->
+          <div class="lg:col-span-2 fade-up fade-up-delay-1">
+            <a href="insider-up.html" class="program-card">
+              <div class="program-card-img">
+                <svg class="program-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+                </svg>
+                <span class="program-badge">PROGRAMA PRINCIPAL</span>
+              </div>
+              <div class="program-card-body">
+                <h3>Insider UP</h3>
+                <p>O programa flagship de transformação de liderança. Um percurso intensivo de 12 semanas com mentorias individuais, sessões de grupo e desafios práticos.</p>
+                <a href="insider-up.html" class="text-caramel font-semibold hover:text-caramel-dark transition">Saber Mais →</a>
+              </div>
+            </a>
+          </div>
+
+          <!-- Featured: Academy -->
+          <div class="lg:row-start-1 fade-up fade-up-delay-2">
+            <a href="#" class="program-card h-full">
+              <div class="program-card-img">
+                <svg class="program-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6.18L23 9 12 3zm6.82 6L12 5.18 5.18 9 12 12.82 18.82 9z"/>
+                </svg>
+                <span class="program-badge">EMPRESAS</span>
+              </div>
+              <div class="program-card-body">
+                <h3>Academy</h3>
+                <p>Programas de desenvolvimento corporativo à medida da tua empresa. Formação de equipas, workshops e consultoria estratégica.</p>
+                <a href="#" class="text-caramel font-semibold hover:text-caramel-dark transition">Saber Mais →</a>
+              </div>
+            </a>
+          </div>
+
+          <!-- Regular: Mentoria com IA -->
+          <div class="fade-up fade-up-delay-3">
+            <div class="program-card">
+              <div class="program-card-img">
+                <svg class="program-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+                <span class="program-badge">NOVO</span>
+              </div>
+              <div class="program-card-body">
+                <h3>Mentoria de Liderança com IA</h3>
+                <p>Combina mentorias humanas com suporte de inteligência artificial. Análise de comportamento em tempo real e feedback contínuo.</p>
+                <a href="#" class="text-caramel font-semibold hover:text-caramel-dark transition">Saber Mais →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Regular: Coaching Individual -->
+          <div class="fade-up fade-up-delay-4">
+            <div class="program-card">
+              <div class="program-card-img">
+                <svg class="program-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                </svg>
+              </div>
+              <div class="program-card-body">
+                <h3>Coaching Individual / Mentoria</h3>
+                <p>Sessões one-to-one personalizadas com um mentor experiente. Ideal para líderes que buscam aceleração no seu desenvolvimento.</p>
+                <a href="#" class="text-caramel font-semibold hover:text-caramel-dark transition">Saber Mais →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Regular: Comunica para se Destacar -->
+          <div class="fade-up fade-up-delay-4">
+            <div class="program-card">
+              <div class="program-card-img">
+                <svg class="program-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25z"/>
+                </svg>
+              </div>
+              <div class="program-card-body">
+                <h3>Comunica para se Destacar</h3>
+                <p>Workshop intensivo em comunicação estratégica, apresentações de impacto e media training. Com Wanessa Andrade, especialista em comunicação.</p>
+                <a href="#" class="text-caramel font-semibold hover:text-caramel-dark transition">Saber Mais →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Regular: Imersões Presenciais -->
+          <div class="fade-up fade-up-delay-4">
+            <div class="program-card">
+              <div class="program-card-img">
+                <svg class="program-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+              </div>
+              <div class="program-card-body">
+                <h3>Imersões Presenciais</h3>
+                <p>Retiros e programas imersivos de fim de semana. Experiências intensivas em contextos especiais para transformação profunda.</p>
+                <a href="#" class="text-caramel font-semibold hover:text-caramel-dark transition">Saber Mais →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Coming Soon: Mente de CEO -->
+        <div class="mt-12 text-center fade-up fade-up-delay-4">
+          <div class="inline-block p-8 border-2 border-caramel">
+            <h3 class="font-serif text-2xl text-black mb-2">Mente de CEO</h3>
+            <p class="text-black mb-4">Programa avançado para CEOs e líderes sénior</p>
+            <span class="program-badge program-badge-soon">BREVEMENTE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PARA QUEM É -->
+    <section class="section section-caramel">
+      <div class="container mx-auto px-6">
+        <h2 class="section-title font-serif text-white text-center mb-12 fade-up">Para Quem São os Nossos Programas</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <div class="text-center fade-up fade-up-delay-1">
+            <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-white text-xl mb-2">Líderes e Gestores</h3>
+            <p class="text-white text-opacity-90">Profissionais que gerem equipas e querem evoluir a sua liderança.</p>
+          </div>
+
+          <div class="text-center fade-up fade-up-delay-2">
+            <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 10 22 15.48 22 12s-4.48-10-10.01-10zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-white text-xl mb-2">Empreendedores</h3>
+            <p class="text-white text-opacity-90">Fundadores e CEOs que querem crescer enquanto líderes.</p>
+          </div>
+
+          <div class="text-center fade-up fade-up-delay-3">
+            <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.89 1.97 1.745 1.97 2.95V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-white text-xl mb-2">Profissionais em Crescimento</h3>
+            <p class="text-white text-opacity-90">Talentos que querem evoluir para posições de liderança.</p>
+          </div>
+
+          <div class="text-center fade-up fade-up-delay-4">
+            <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.89 1.97 1.745 1.97 2.95V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-white text-xl mb-2">Empresas</h3>
+            <p class="text-white text-opacity-90">Organizações que querem desenvolver as suas equipas e líderes.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: AS MENTORAS -->
+    <section class="section bg-cream" id="team">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <span class="section-label fade-up">A EQUIPA</span>
+          <h2 class="section-title font-serif text-black fade-up fade-up-delay-1">Quem Te Vai Acompanhar</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
+          <!-- Patrícia Moreira -->
+          <div class="mentor-card fade-up fade-up-delay-1">
+            <div class="mentor-avatar">PM</div>
+            <div>
+              <h3 class="font-serif text-black text-lg mb-1">Patrícia Moreira</h3>
+              <p class="text-caramel font-semibold text-sm mb-3">Fundadora & Mentora Principal</p>
+              <p class="text-black text-sm leading-relaxed mb-4">
+                Mestre em Psicologia do Trabalho e Organizações. +15 anos de experiência em liderança, inteligência emocional e desenvolvimento humano. Especialista em transformação organizacional e coaching executivo.
+              </p>
+              <a href="#" class="text-caramel font-semibold text-sm hover:text-caramel-dark transition">Conhecer mais →</a>
+            </div>
+          </div>
+
+          <!-- Wanessa Andrade -->
+          <div class="mentor-card fade-up fade-up-delay-2">
+            <div class="mentor-avatar">WA</div>
+            <div>
+              <h3 class="font-serif text-black text-lg mb-1">Wanessa Andrade</h3>
+              <p class="text-caramel font-semibold text-sm mb-3">Mentora de Comunicação</p>
+              <p class="text-black text-sm leading-relaxed mb-4">
+                Jornalista com +20 anos de experiência. Ex-TV Globo, finalista Emmy Awards. Especialista em media training, comunicação estratégica e storytelling de marca. Transformou centenas de líderes em comunicadores impactantes.
+              </p>
+              <a href="#" class="text-caramel font-semibold text-sm hover:text-caramel-dark transition">Conhecer mais →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: FRASE INSTITUCIONAL -->
+    <section class="section section-caramel py-24">
+      <div class="container mx-auto px-6 text-center">
+        <p class="font-serif text-white text-4xl md:text-5xl italic leading-tight mb-8 fade-up">
+          "Não formamos apenas profissionais.<br>Formamos líderes conscientes."
+        </p>
+        <p class="font-serif text-white text-3xl opacity-50 fade-up fade-up-delay-1">Ki</p>
+      </div>
+    </section>
+
+    <!-- SECTION 8: CTA FINAL -->
+    <section class="section bg-cream">
+      <div class="container mx-auto px-6 max-w-2xl text-center">
+        <h2 class="font-serif text-black text-4xl mb-4 fade-up">
+          Pronto para transformar a forma como lideras?
+        </h2>
+
+        <p class="text-black text-lg mb-8 fade-up fade-up-delay-1">
+          Sem compromisso. Vamos perceber juntos qual o melhor caminho para ti.
+        </p>
+
+        <a href="#" class="btn btn-primary inline-block fade-up fade-up-delay-2">
+          Agendar Conversa Estratégica
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container mx-auto px-6 max-w-5xl">
+      <!-- Footer Content Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+
+        <!-- About Column -->
+        <div>
+          <h4 class="font-serif">Knowledge Institute</h4>
+          <p class="text-sm leading-relaxed mb-4">
+            Desenvolvendo líderes com propósito e resultados desde 2019.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="text-cream hover:text-caramel transition">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="#" class="text-cream hover:text-caramel transition">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.953 4.57a10 10 0 002.856-3.51 9.86 9.86 0 01-2.836.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+              </svg>
+            </a>
+            <a href="#" class="text-cream hover:text-caramel transition">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.722-2.006 1.414-.103.25-.129.599-.129.948v5.443h-3.562s.048-8.811 0-9.72h3.562v1.375c.429-.661 1.196-1.6 2.905-1.6 2.125 0 3.72 1.389 3.72 4.375v5.57zM5.337 8.855c-1.144 0-1.915-.758-1.915-1.708 0-.959.77-1.708 1.951-1.708 1.179 0 1.913.749 1.929 1.708 0 .95-.75 1.708-1.965 1.708zm1.458 11.597H3.894V9.732h2.901v10.72zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links Rápidos -->
+        <div>
+          <h4 class="font-serif">Links Rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#quem-somos">Quem Somos</a></li>
+            <li><a href="#pilares">Os 3 Pilares</a></li>
+            <li><a href="#programas">Programas</a></li>
+            <li><a href="#team">A Equipa</a></li>
+            <li><a href="#contactos">Contactos</a></li>
+          </ul>
+        </div>
+
+        <!-- Programas -->
+        <div>
+          <h4 class="font-serif">Programas</h4>
+          <ul class="footer-links">
+            <li><a href="insider-up.html">Insider UP</a></li>
+            <li><a href="academy.html">Academy</a></li>
+            <li><a href="mentoria-ia.html">Mentoria com IA</a></li>
+            <li><a href="coaching.html">Coaching Individual</a></li>
+            <li><a href="comunica.html">Comunica para se Destacar</a></li>
+            <li><a href="imersoes.html">Imersões Presenciais</a></li>
+          </ul>
+        </div>
+
+        <!-- Contactos -->
+        <div id="contactos">
+          <h4 class="font-serif">Contactos</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@knowledge-institute.pt">hello@knowledge-institute.pt</a></li>
+            <li><a href="tel:+351913037172">+351 913 037 172</a></li>
+            <li>Lisboa, Portugal</li>
+            <li class="mt-4">
+              <a href="https://wa.me/351913037172" target="_blank" rel="noopener noreferrer" class="text-caramel hover:text-caramel-light font-semibold">
+                Fala Connosco no WhatsApp
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Newsletter Signup -->
+      <div class="border-t border-opacity-10 border-cream pt-8 mb-8">
+        <div class="max-w-md">
+          <h4 class="font-serif mb-4">Recebe as Nossas Reflexões</h4>
+          <p class="text-sm mb-4">Conteúdos sobre liderança, desenvolvimento humano e transformação.</p>
+          <form class="footer-newsletter flex">
+            <input type="email" placeholder="O teu email" required>
+            <button type="submit">Subscrever</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2024 Knowledge Institute. Todos os direitos reservados.</p>
+        <p>Identidade visual por <a href="https://drible.pt" target="_blank" rel="noopener noreferrer" class="hover:text-caramel">Drible.pt</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a href="https://wa.me/351913037172" target="_blank" rel="noopener noreferrer" class="whatsapp-float" title="Contacta-nos no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.946 1.347l-.355.187-3.68-.967.984 3.231-.196.315c-.99 1.577-1.516 3.407-1.516 5.362 0 5.467 4.455 9.922 9.92 9.922h.007c2.6 0 5.043-.996 6.877-2.804 1.834-1.81 2.846-4.235 2.846-6.79 0-5.468-4.456-9.923-9.923-9.923m8.081 18.306c-1.944 1.724-4.38 2.676-6.968 2.676h-.006c-5.396 0-9.778-4.383-9.778-9.78 0-1.747.434-3.452 1.261-4.923l.141-.252-1.344-3.501 3.798 1.039.379-.243c1.302-.835 2.811-1.274 4.382-1.274 5.396 0 9.779 4.383 9.779 9.78 0 2.6-.996 5.045-2.806 6.887z"/>
+    </svg>
+  </a>
+
+  <!-- Custom JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Lucide Icons Init -->
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>

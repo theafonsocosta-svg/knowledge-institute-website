@@ -1,0 +1,30 @@
+{
+  "rewrites": [
+    { "source": "/insider-up", "destination": "/insider-up.html" },
+    { "source": "/mentoria-ia", "destination": "/mentoria-ia.html" },
+    { "source": "/academy", "destination": "/academy.html" },
+    { "source": "/coaching", "destination": "/coaching.html" },
+    { "source": "/comunica", "destination": "/comunica.html" },
+    { "source": "/imersoes", "destination": "/imersoes.html" },
+    { "source": "/mente-de-ceo", "destination": "/mente-de-ceo.html" },
+    { "source": "/metodologia", "destination": "/metodologia.html" },
+    { "source": "/sobre", "destination": "/sobre.html" },
+    { "source": "/contactos", "destination": "/contactos.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "X-XSS-Protection", "value": "1; mode=block" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}
